@@ -48,7 +48,6 @@
 4. **Artifacts** are written to `learning_space_generator/output/` and indexed in the DB.
 5. **Frontend** displays status, graphs, and semantic results.
 
-Note: the data-flow diagram should be a separate image (add it when available).
 
 ---
 
@@ -131,7 +130,7 @@ These metrics and thresholds are used in the project's validation and reported r
 - Docker Compose (recommended)
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/milanovicmilos/knowledge-space-builder.git
 cd knowledge-space-builder
 
 docker compose up --build

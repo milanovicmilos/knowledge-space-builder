@@ -48,8 +48,6 @@
 4. **Rezultati** se zapisuju u `learning_space_generator/output/` i indeksiraju u bazi.
 5. **Frontend** prikazuje statuse, grafove i semantičke rezultate.
 
-Napomena: dijagram toka podataka je izdvojen (ubaci posebnu sliku kada bude dostupna).
-
 ---
 
 ## LSG pipeline (9 faza)
@@ -131,7 +129,7 @@ Ovi rezultati i pragovi su dokumentovani u `seminarski_rad.md`.
 - Docker Compose (preporučeni način)
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/milanovicmilos/knowledge-space-builder.git
 cd knowledge-space-builder
 
 docker compose up --build

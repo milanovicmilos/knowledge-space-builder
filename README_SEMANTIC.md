@@ -206,7 +206,7 @@ Projekat se pokreće koristeći Docker Compose, što omogućava jednostavnu inst
 
 ```bash
 # Kloniraj repozitorijum
-git clone <repository-url>
+git clone https://github.com/milanovicmilos/knowledge-space-builder.git
 cd knowledge-space-builder
 
 # Pokreni sve servise
